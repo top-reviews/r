@@ -1,6 +1,24 @@
 [build]
   publish = "."
 
+[[redirects]]
+  from = "/robots.txt"
+  to = "/robots_netlify.txt"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/"
+  to = "/index_netlify.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/index.html"
+  to = "/index_netlify.html"
+  status = 200
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]

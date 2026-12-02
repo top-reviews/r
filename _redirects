@@ -4,6 +4,10 @@
 /sitemap_video.xml              /sitemap_video.xml              200
 /sitemap_news.xml               /sitemap_news.xml               200
 /sitemap.xml                    /sitemap.xml                    200
+/sitemap_vercel.xml             /sitemap_vercel.xml             200
+/sitemap_vercel_video.xml       /sitemap_vercel_video.xml       200
+/sitemap_vercel_news.xml        /sitemap_vercel_news.xml        200
+/sitemap_vercel_index.xml       /sitemap_vercel_index.xml       200
 /sitemap_cloudflare.xml         /sitemap_cloudflare.xml         200
 /sitemap_cloudflare_video.xml   /sitemap_cloudflare_video.xml   200
 /sitemap_cloudflare_news.xml    /sitemap_cloudflare_news.xml    200

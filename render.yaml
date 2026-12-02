@@ -3,7 +3,17 @@ services:
     name: top-reviews-v2
     env: static
     staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /robots.txt
+        destination: /robots_render.txt
+      - type: rewrite
+        source: /
+        destination: /index_render.html
+      - type: rewrite
+        source: /index.html
+        destination: /index_render.html
     headers:
       - path: /*
         name: X-Robots-Tag
-        value: index, follow
+        value: index, follow, max-image-preview:large, max-video-preview:-1

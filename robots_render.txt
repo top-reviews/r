@@ -1,0 +1,18 @@
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://smartdeals-reviews.onrender.com/sitemap_render_index.xml
+Sitemap: https://smartdeals-reviews.onrender.com/sitemap_render.xml
+Sitemap: https://smartdeals-reviews.onrender.com/sitemap_render_video.xml

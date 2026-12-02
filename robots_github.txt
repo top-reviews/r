@@ -1,0 +1,18 @@
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://top-reviews.github.io/r/sitemap_github_index.xml
+Sitemap: https://top-reviews.github.io/r/sitemap_github.xml
+Sitemap: https://top-reviews.github.io/r/sitemap_github_video.xml

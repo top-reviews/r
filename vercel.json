@@ -1,6 +1,11 @@
 {
   "cleanUrls": false,
   "trailingSlash": false,
+  "rewrites": [
+    { "source": "/robots.txt", "destination": "/robots_vercel.txt" },
+    { "source": "/", "destination": "/index_vercel.html" },
+    { "source": "/index.html", "destination": "/index_vercel.html" }
+  ],
   "headers": [
     {
       "source": "/(.*)",

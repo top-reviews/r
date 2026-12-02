@@ -1,0 +1,18 @@
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://primebuyer-reviews.vercel.app/sitemap_index.xml
+Sitemap: https://primebuyer-reviews.vercel.app/sitemap_vercel.xml
+Sitemap: https://primebuyer-reviews.vercel.app/sitemap_video.xml
